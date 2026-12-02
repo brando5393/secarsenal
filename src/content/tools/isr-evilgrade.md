@@ -3,7 +3,7 @@ name: "isr-evilgrade"
 tagline: "Evilgrade framework"
 categories: ["execution"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/isr-evilgrade/"
 downloadUrl: "https://github.com/infobyte/evilgrade"
 repoUrl: "https://gitlab.com/kalilinux/packages/isr-evilgrade"

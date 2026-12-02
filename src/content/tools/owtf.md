@@ -3,7 +3,7 @@ name: "owtf"
 tagline: "The Offensive (Web) Testing Framework."
 categories: ["webapp"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/webapp.html"
 downloadUrl: "https://www.owasp.org/index.php/OWASP_OWTF"
 commonlyOn: ["BlackArch"]

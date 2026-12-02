@@ -3,7 +3,7 @@ name: "tightvnc"
 tagline: "Virtual network computing password tool"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/tightvnc/"
 downloadUrl: "https://www.tightvnc.com"
 repoUrl: "https://salsa.debian.org/debian-remote-team/tightvnc"

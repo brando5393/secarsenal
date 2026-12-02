@@ -3,7 +3,7 @@ name: "safecopy"
 tagline: "Data recovery tool for problematic or damaged media"
 categories: ["forensic-carving-tools"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/safecopy/"
 downloadUrl: "http://safecopy.sf.net"
 repoUrl: "https://salsa.debian.org/pkg-security-team/safecopy"

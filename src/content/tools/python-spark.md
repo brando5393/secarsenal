@@ -3,7 +3,7 @@ name: "python-spark"
 tagline: "An Early-Algorithm Context-free grammar Parser"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/python-spark"
 downloadUrl: "https://github.com/rocky/python-spark/"
 commonlyOn: ["ArchStrike"]

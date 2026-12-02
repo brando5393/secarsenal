@@ -3,7 +3,7 @@ name: "python-async"
 tagline: "Async aims to make writing asyncronous processing easier."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/python-async"
 downloadUrl: "https://pypi.org/project/async/"
 commonlyOn: ["ArchStrike"]

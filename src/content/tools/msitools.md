@@ -3,7 +3,7 @@ name: "msitools"
 tagline: "Windows Installer file manipulation tool"
 categories: ["resource-development"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/msitools/"
 downloadUrl: "https://wiki.gnome.org/msitools"
 repoUrl: "https://salsa.debian.org/debian/msitools"

@@ -3,7 +3,7 @@ name: "instaloader"
 tagline: "Instagram automatic photo downloader"
 categories: ["identity-information"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/instaloader/"
 downloadUrl: "https://github.com/instaloader/instaloader"
 repoUrl: "https://salsa.debian.org/debian/instaloader"

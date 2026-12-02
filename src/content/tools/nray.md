@@ -3,7 +3,7 @@ name: "nray"
 tagline: "Distributed port scanner."
 categories: ["scanner"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/scanner.html"
 downloadUrl: "https://github.com/nray-scanner/nray"
 commonlyOn: ["BlackArch"]

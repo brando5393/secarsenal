@@ -3,7 +3,7 @@ name: "python-pydeep"
 tagline: "This is the Python interface to ssdeep."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/python-pydeep"
 downloadUrl: "https://pypi.org/project/pydeep/"
 commonlyOn: ["ArchStrike"]

@@ -3,7 +3,7 @@ name: "libfixbuf"
 tagline: "IPFIX Message Format Implementation"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/libfixbuf"
 downloadUrl: "http://tools.netsa.cert.org/fixbuf/"
 commonlyOn: ["ArchStrike"]

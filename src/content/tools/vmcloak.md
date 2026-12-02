@@ -3,7 +3,7 @@ name: "vmcloak"
 tagline: "Automated Virtual Machine Generation and Cloaking for Cuckoo Sandbox."
 categories: ["malware"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/malware.html"
 downloadUrl: "https://github.com/Cryss76/vmcloak"
 commonlyOn: ["BlackArch"]

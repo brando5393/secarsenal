@@ -3,7 +3,7 @@ name: "ligolo-mp"
 tagline: "Multiplayer pivoting solution"
 categories: ["protocol-tunneling"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/ligolo-mp/"
 downloadUrl: "https://github.com/ttpreport/ligolo-mp"
 repoUrl: "https://gitlab.com/kalilinux/packages/ligolo-mp"

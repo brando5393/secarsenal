@@ -3,7 +3,7 @@ name: "rbasefind"
 tagline: "A firmware base address search tool."
 categories: ["binary"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/binary.html"
 downloadUrl: "https://github.com/sgayou/rbasefind"
 commonlyOn: ["BlackArch"]

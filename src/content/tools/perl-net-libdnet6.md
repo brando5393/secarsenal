@@ -3,11 +3,10 @@ name: "perl-net-libdnet6"
 tagline: "Adds IPv6 support to Net::Libdnet."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/perl-net-libdnet6"
-downloadUrl: "https://metacpan.org/pod/Net::Libdnet6"
 commonlyOn: ["ArchStrike"]
-gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S perl-net-libdnet6`. See the official ArchStrike package listing and upstream homepage linked above for details."
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S perl-net-libdnet6`. See the official ArchStrike package listing linked above for details."
 ---
 
 Adds IPv6 support to Net::Libdnet.

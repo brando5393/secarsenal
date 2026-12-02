@@ -3,7 +3,7 @@ name: "threatspec"
 tagline: "Project to integrate threat modelling into development process."
 categories: ["defensive"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/defensive.html"
 downloadUrl: "https://github.com/threatspec/threatspec"
 commonlyOn: ["BlackArch"]

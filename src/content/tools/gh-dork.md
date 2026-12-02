@@ -3,7 +3,7 @@ name: "gh-dork"
 tagline: "Github dorking tool."
 categories: ["recon"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/recon.html"
 downloadUrl: "https://github.com/molly/gh-dork"
 commonlyOn: ["BlackArch"]

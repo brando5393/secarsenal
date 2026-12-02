@@ -3,7 +3,7 @@ name: "The Knot"
 tagline: "Wedding registry search allowing lookup of couples' wedding registries by name. Part of The Knot comprehensive wedding planning platform."
 categories: ["people-search-engines"]
 platforms: ["Web"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.theknot.com/registry/couplesearch"
 commonlyOn: []
 gettingStarted: "Best for: Finding wedding registries by couple name. See the official site linked above for details."

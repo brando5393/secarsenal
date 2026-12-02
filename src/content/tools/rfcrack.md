@@ -3,7 +3,7 @@ name: "rfcrack"
 tagline: "A Software Defined Radio Attack Tool."
 categories: ["cracker"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/cracker.html"
 downloadUrl: "https://github.com/cclabsInc/RFCrack"
 commonlyOn: ["BlackArch"]

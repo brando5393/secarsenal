@@ -3,7 +3,7 @@ name: "cilium-cli"
 tagline: "Cilium CLI (program)"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/cilium-cli/"
 downloadUrl: "https://github.com/cilium/cilium-cli"
 repoUrl: "https://gitlab.com/kalilinux/packages/cilium-cli"

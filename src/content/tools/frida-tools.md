@@ -3,7 +3,7 @@ name: "frida-tools"
 tagline: "Frida CLI tools"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/frida-tools"
 downloadUrl: "https://frida.re"
 commonlyOn: ["ArchStrike"]

@@ -3,7 +3,7 @@ name: "python-libtaxii"
 tagline: "TAXII Library."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/python-libtaxii"
 downloadUrl: "https://github.com/TAXIIProject/libtaxii"
 commonlyOn: ["ArchStrike"]

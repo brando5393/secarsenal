@@ -3,7 +3,7 @@ name: "wificurse"
 tagline: "WiFi jamming tool."
 categories: ["wireless"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/wireless.html"
 downloadUrl: "https://github.com/oblique/wificurse"
 commonlyOn: ["BlackArch"]

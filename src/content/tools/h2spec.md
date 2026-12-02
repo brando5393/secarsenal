@@ -3,7 +3,7 @@ name: "h2spec"
 tagline: "A conformance testing tool for HTTP/2 implementation."
 categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/misc.html"
 downloadUrl: "https://github.com/summerwind/h2spec"
 commonlyOn: ["BlackArch"]

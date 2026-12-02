@@ -3,7 +3,7 @@ name: "macchanger"
 tagline: "Utility for manipulating the MAC address of network interfaces"
 categories: ["defense-evasion"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/macchanger/"
 downloadUrl: "https://github.com/alobbs/macchanger"
 repoUrl: "https://salsa.debian.org/debian/macchanger"

@@ -3,7 +3,7 @@ name: "webfixy"
 tagline: "On-the-fly decryption proxy for MikroTik RouterOS WebFig sessions."
 categories: ["proxy"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/proxy.html"
 downloadUrl: "https://github.com/takeshixx/webfixy"
 commonlyOn: ["BlackArch"]

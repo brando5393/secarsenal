@@ -3,7 +3,7 @@ name: "parameth"
 tagline: "This tool can be used to brute discover GET and POST parameters."
 categories: ["webapp"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/webapp.html"
 downloadUrl: "https://github.com/mak-/parameth"
 commonlyOn: ["BlackArch"]
