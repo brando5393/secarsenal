@@ -3,7 +3,7 @@ name: "xsssniper"
 tagline: "An automatic XSS discovery tool"
 categories: ["webapp"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/webapp.html"
 downloadUrl: "https://github.com/gbrindisi/xsssniper"
 commonlyOn: ["BlackArch"]

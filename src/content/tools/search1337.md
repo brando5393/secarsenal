@@ -3,7 +3,7 @@ name: "search1337"
 tagline: "1337Day Online Exploit Scanner."
 categories: ["automation"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/automation.html"
 downloadUrl: "https://github.com/b3mb4m/Search1337"
 commonlyOn: ["BlackArch"]

@@ -3,7 +3,7 @@ name: "nipper-ng"
 tagline: "Device security configuration review tool"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/nipper-ng/"
 repoUrl: "https://gitlab.com/kalilinux/packages/nipper-ng"
 commonlyOn: ["Kali Linux"]

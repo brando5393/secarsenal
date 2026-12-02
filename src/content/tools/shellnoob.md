@@ -3,7 +3,7 @@ name: "shellnoob"
 tagline: "Shellcode writing toolkit"
 categories: ["resource-development"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/shellnoob/"
 downloadUrl: "https://github.com/reyammer/shellnoob"
 repoUrl: "https://gitlab.com/kalilinux/packages/shellnoob"

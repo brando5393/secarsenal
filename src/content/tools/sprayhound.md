@@ -3,7 +3,7 @@ name: "sprayhound"
 tagline: "Password spraying tool and Bloodhound integration"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/sprayhound/"
 downloadUrl: "https://github.com/Hackndo/sprayhound"
 repoUrl: "https://gitlab.com/kalilinux/packages/sprayhound"

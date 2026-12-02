@@ -3,7 +3,7 @@ name: "tplmap"
 tagline: "Automatic Server-Side Template Injection Detection and Exploitation Tool."
 categories: ["webapp"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/webapp.html"
 downloadUrl: "https://github.com/epinna/tplmap"
 commonlyOn: ["BlackArch"]

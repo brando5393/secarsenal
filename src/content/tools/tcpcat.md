@@ -3,7 +3,7 @@ name: "tcpcat"
 tagline: "High-performance network reconnaissance and vulnerability intelligence scanner with an eBPF/AF_XDP engine."
 categories: ["scanner"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/scanner.html"
 downloadUrl: "https://github.com/NycolazSec/tcpcat"
 commonlyOn: ["BlackArch"]

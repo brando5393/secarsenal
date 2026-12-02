@@ -3,7 +3,7 @@ name: "scrape-dns-git"
 tagline: "Searches for interesting cached DNS entries."
 categories: ["scanners"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/scrape-dns-git"
 downloadUrl: "https://github.com/304GEEK/Scrape-DNS"
 commonlyOn: ["ArchStrike"]

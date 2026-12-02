@@ -3,7 +3,7 @@ name: "wordpresscan"
 tagline: "WPScan rewritten in Python + some WPSeku ideas."
 categories: ["scanner"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/scanner.html"
 downloadUrl: "https://github.com/swisskyrepo/Wordpresscan"
 commonlyOn: ["BlackArch"]

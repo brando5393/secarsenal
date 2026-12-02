@@ -3,7 +3,7 @@ name: "rkhunter"
 tagline: "Rootkit, backdoor, sniffer and exploit scanner"
 categories: ["forensics"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/rkhunter/"
 downloadUrl: "https://rkhunter.sourceforge.net"
 repoUrl: "https://salsa.debian.org/pkg-security-team/rkhunter"

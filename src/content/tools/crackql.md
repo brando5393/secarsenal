@@ -3,7 +3,7 @@ name: "crackql"
 tagline: "GraphQL password brute-force and fuzzing utility"
 categories: ["webapp"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/webapp.html"
 downloadUrl: "https://github.com/nicholasaleks/CrackQL"
 commonlyOn: ["BlackArch"]

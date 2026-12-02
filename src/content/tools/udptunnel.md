@@ -3,7 +3,7 @@ name: "udptunnel"
 tagline: "Tunnel UDP packets over a TCP connection"
 categories: ["protocol-tunneling"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/udptunnel/"
 downloadUrl: "http://www1.cs.columbia.edu/~lennox/udptunnel/"
 repoUrl: "https://salsa.debian.org/debian/udptunnel"

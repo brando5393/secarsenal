@@ -3,7 +3,7 @@ name: "decodify"
 tagline: "Tool that can detect and decode encoded strings, recursively."
 categories: ["crypto"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/crypto.html"
 downloadUrl: "https://github.com/UltimateHackers/Decodify"
 commonlyOn: ["BlackArch"]

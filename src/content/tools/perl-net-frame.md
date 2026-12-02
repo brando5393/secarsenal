@@ -3,7 +3,7 @@ name: "perl-net-frame"
 tagline: "The base framework for frame crafting."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/perl-net-frame"
 downloadUrl: "https://metacpan.org/pod/Net::Frame"
 commonlyOn: ["ArchStrike"]

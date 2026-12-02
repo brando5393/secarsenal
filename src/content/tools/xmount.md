@@ -3,7 +3,7 @@ name: "xmount"
 tagline: "Tool for crossmounting between disk image formats"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/xmount/"
 downloadUrl: "https://www.sits.lu/xmount"
 repoUrl: "https://salsa.debian.org/pkg-security-team/xmount"

@@ -3,7 +3,7 @@ name: "python-selenium"
 tagline: "A browser automation framework and ecosystem"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/python-selenium"
 downloadUrl: "https://github.com/SeleniumHQ/Selenium"
 commonlyOn: ["ArchStrike"]

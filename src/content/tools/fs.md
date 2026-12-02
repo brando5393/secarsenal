@@ -3,7 +3,7 @@ name: "fs"
 tagline: "Filesystem abstraction layer"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/fs"
 downloadUrl: "http://pyfilesystem.org"
 commonlyOn: ["ArchStrike"]

@@ -3,7 +3,7 @@ name: "sshuttle"
 tagline: "Transparent proxy server for VPN over SSH"
 categories: ["protocol-tunneling"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/sshuttle/"
 downloadUrl: "https://github.com/sshuttle/sshuttle"
 repoUrl: "https://salsa.debian.org/debian/sshuttle"

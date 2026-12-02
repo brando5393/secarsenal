@@ -3,7 +3,7 @@ name: "sea"
 tagline: "A tool to help to create exploits of binary programs."
 categories: ["malware"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://blackarch.org/malware.html"
 downloadUrl: "https://github.com/neuromancer/SEA"
 commonlyOn: ["BlackArch"]

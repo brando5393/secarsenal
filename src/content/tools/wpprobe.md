@@ -3,7 +3,7 @@ name: "wpprobe"
 tagline: "Fast WordPress plugin enumeration tool"
 categories: ["web-scanning"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/wpprobe/"
 downloadUrl: "https://github.com/Chocapikk/wpprobe"
 repoUrl: "https://gitlab.com/kalilinux/packages/wpprobe"

@@ -3,7 +3,7 @@ name: "perl-geography-countries"
 tagline: "2-letter, 3-letter, and numerical codes for countries."
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://archstrike.org/packages/perl-geography-countries"
 downloadUrl: "https://metacpan.org/pod/Geography::Countries"
 commonlyOn: ["ArchStrike"]

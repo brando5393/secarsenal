@@ -3,7 +3,7 @@ name: "teamsploit"
 tagline: "Tools for group based penetration testing"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/teamsploit/"
 downloadUrl: "http://www.teamsploit.com"
 repoUrl: "https://gitlab.com/kalilinux/packages/teamsploit"

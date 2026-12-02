@@ -3,7 +3,7 @@ name: "pnscan"
 tagline: "Multi threaded port scanner"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2026-12-02
 docsUrl: "https://www.kali.org/tools/pnscan/"
 downloadUrl: "https://github.com/ptrrkssn/pnscan"
 repoUrl: "https://salsa.debian.org/pkg-security-team/pnscan"
