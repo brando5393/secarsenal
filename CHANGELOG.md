@@ -31,6 +31,12 @@ one line per month. See CONTRIBUTING.md.
   allowlisted in `scripts/audit-allowlist.json` until 2027-04-01, with
   reasons: no cheerio release supports the fixed majors, and the worst
   case is a stalled sync job. See SECURITY.md.
+- Dependency advisories in the `mcp-server/` lockfile, cleared with
+  `npm audit fix` (no `--force`): cross-spawn (critical, 7.0.6 to 7.1.2),
+  hono (4.13.14 to 4.13.28), @hono/node-server (2.1.5 to 2.2.0) and semver
+  (7.8.5 to 7.8.6). `npm audit --omit=dev` is clean. wrangler also moved
+  (4.156.0 to 4.172.1, dev only); its ws advisories remain open in the dev
+  tree and need `--force`.
 
 ### Changed
 - Dependency bumps (Dependabot #63, #68, #69, #70): astro ^7.4.12,
