@@ -1,9 +1,9 @@
 ---
 name: "sdrangel"
 tagline: "Qt-based SDR front-end for various devices"
-categories: ["uncategorized"]
+categories: ["radio-frequency"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/sdrangel/"
 downloadUrl: "https://www.sdrangel.org/"
 repoUrl: "https://salsa.debian.org/debian-hamradio-team/sdrangel"

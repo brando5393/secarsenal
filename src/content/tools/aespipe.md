@@ -1,15 +1,15 @@
 ---
 name: "aespipe"
-tagline: "Reads data from stdin and outputs encrypted or decrypted results to stdout."
-categories: ["crypto"]
+tagline: "Reads data from stdin and outputs encrypted or decrypted results to stdout"
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/crypto.html"
-downloadUrl: "http://loop-aes.sourceforge.net/aespipe/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S aespipe` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/aespipe"
+downloadUrl: "http://loop-aes.sourceforge.net/aespipe"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S aespipe`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Reads data from stdin and outputs encrypted or decrypted results to stdout.
+Reads data from stdin and outputs encrypted or decrypted results to stdout
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

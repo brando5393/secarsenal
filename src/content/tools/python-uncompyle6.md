@@ -1,15 +1,15 @@
 ---
 name: "python-uncompyle6"
-tagline: "A Python cross-version decompiler."
-categories: ["decompiler"]
+tagline: "Python byte-code disassembler and source-code converter."
+categories: ["decompile"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/decompiler.html"
-downloadUrl: "https://pypi.org/project/uncompyle6/#files"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S python-uncompyle6` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/python-uncompyle6"
+downloadUrl: "https://github.com/rocky/python-uncompyle6/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S python-uncompyle6`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A Python cross-version decompiler.
+Python byte-code disassembler and source-code converter.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

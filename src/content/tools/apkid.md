@@ -1,15 +1,16 @@
 ---
-name: "apkid"
-tagline: "Android Application Identifier for Packers, Protectors, Obfuscators and Oddities."
-categories: ["mobile"]
+name: "APKiD"
+tagline: "Identify compilers, packers, and obfuscators used to protect Android APK and DEX files."
+categories: ["android"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/mobile.html"
+license: "GNU General Public License v3.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/statically+analyze+code/android"
 downloadUrl: "https://github.com/rednaga/APKiD"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S apkid` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Android Application Identifier for Packers, Protectors, Obfuscators and Oddities.
+Identify compilers, packers, and obfuscators used to protect Android APK and DEX files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

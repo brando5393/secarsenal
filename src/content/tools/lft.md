@@ -1,15 +1,15 @@
 ---
 name: "lft"
-tagline: "A layer four traceroute implementing numerous other features."
+tagline: "A layer four traceroute implementing numerous other features"
 categories: ["recon"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/recon.html"
-downloadUrl: "http://pwhois.org/lft/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S lft` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/lft"
+downloadUrl: "https://pwhois.org/lft/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S lft`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A layer four traceroute implementing numerous other features.
+A layer four traceroute implementing numerous other features
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,9 +1,9 @@
 ---
 name: "asleap"
 tagline: "A tool for exploiting Cisco LEAP networks"
-categories: ["wifi"]
+categories: ["wifi-credential-access"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/asleap/"
 downloadUrl: "https://www.willhackforsushi.com/"
 repoUrl: "https://gitlab.com/kalilinux/packages/asleap"

@@ -1,15 +1,22 @@
 ---
-name: "intercepter-ng"
-tagline: "A next generation sniffer including a lot of features: capturing passwords/hashes, sniffing chat messages, performing ma"
-categories: ["windows"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/windows.html"
-downloadUrl: "http://sniff.su/download.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S intercepter-ng` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+name: "Intercepter-NG"
+tagline: "Multifunctional network toolkit"
+categories: ["sniffing-spoofing","wifi"]
+platforms: ["Android"]
+lastVerified: 2027-01-01
+docsUrl: "http://sniff.su/"
+commonlyOn: []
+gettingStarted: "Install from the Kali NetHunter App Store (store.nethunter.com) or NetHunter's own app repository on an Android device."
 ---
 
-A next generation sniffer including a lot of features: capturing passwords/hashes, sniffing chat messages, performing man-in-the-middle attacks, etc.
+Intercepter-NG is a multifunctional network toolkit for various types of IT specialists. It has functionality of
+several famous separate tools and more over offers a good and unique alternative of Wireshark for android.
+The main features are:
+* network discovery with OS detection
+* network traffic analysis
+* passwords recovery
+* files recovery
+
+WARNING! If you face any problems reinstall busybox and supersu!
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

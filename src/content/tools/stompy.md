@@ -1,15 +1,15 @@
 ---
 name: "stompy"
-tagline: "An advanced utility to test the quality of WWW session identifiers and other tokens that are meant to be unpredictable."
+tagline: "an advanced utility to test the quality of WWW session identifiers and other tokens that are meant to be unpredictable."
 categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-downloadUrl: "https://lcamtuf.coredump.cx/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S stompy` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/stompy"
+downloadUrl: "http://lcamtuf.coredump.cx/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S stompy`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-An advanced utility to test the quality of WWW session identifiers and other tokens that are meant to be unpredictable.
+an advanced utility to test the quality of WWW session identifiers and other tokens that are meant to be unpredictable.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

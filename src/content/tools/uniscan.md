@@ -1,9 +1,9 @@
 ---
 name: "uniscan"
 tagline: "LFI, RFI, and RCE vulnerability scanner"
-categories: ["web-scanning"]
+categories: ["web-vulnerability-scanning"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/uniscan/"
 downloadUrl: "https://sourceforge.net/projects/uniscan/"
 repoUrl: "https://gitlab.com/kalilinux/packages/uniscan"

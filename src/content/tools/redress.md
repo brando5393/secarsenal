@@ -1,15 +1,16 @@
 ---
-name: "redress"
-tagline: "A tool for analyzing stripped Go binaries."
-categories: ["binary"]
+name: "Redress"
+tagline: "Analyze stripped Go binaries to recover symbols, types, source structure, and integrate with Radare2."
+categories: ["go"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/binary.html"
+license: "GNU Affero General Public License v3.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/examine+static+properties/go"
 downloadUrl: "https://github.com/goretk/redress"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S redress` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A tool for analyzing stripped Go binaries.
+Analyze stripped Go binaries to recover symbols, types, source structure, and integrate with Radare2.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

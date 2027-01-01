@@ -1,15 +1,15 @@
 ---
 name: "binaryninja"
-tagline: "A new kind of reversing platform (demo version)."
-categories: ["reversing"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/reversing.html"
-downloadUrl: "https://binary.ninja/free/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S binaryninja` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+tagline: "Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform."
+categories: ["disassemblers"]
+platforms: ["Windows"]
+lastVerified: 2027-01-01
+docsUrl: "https://github.com/mandiant/VM-Packages/tree/main/packages/binaryninja.vm"
+downloadUrl: "https://binary.ninja"
+commonlyOn: ["FLARE VM"]
+gettingStarted: "Included by default in a FLARE VM install (`binaryninja` package). See the official VM-Packages listing and upstream homepage linked above for details."
 ---
 
-A new kind of reversing platform (demo version).
+Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

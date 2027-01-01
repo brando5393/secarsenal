@@ -3,11 +3,11 @@ name: "metacoretex"
 tagline: "MetaCoretex is an entirely JAVA vulnerability scanning framework for databases."
 categories: ["database"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/database.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/metacoretex"
 downloadUrl: "http://metacoretex.sourceforge.net/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S metacoretex` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S metacoretex`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 MetaCoretex is an entirely JAVA vulnerability scanning framework for databases.

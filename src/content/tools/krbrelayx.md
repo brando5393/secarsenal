@@ -1,9 +1,9 @@
 ---
 name: "krbrelayx"
 tagline: "Kerberos relaying and unconstrained delegation abuse toolkit"
-categories: ["kerberoasting"]
+categories: ["lateral-movement"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/krbrelayx/"
 downloadUrl: "https://github.com/dirkjanm/krbrelayx"
 repoUrl: "https://gitlab.com/kalilinux/packages/krbrelayx"

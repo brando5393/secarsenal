@@ -1,15 +1,16 @@
 ---
 name: "pev"
-tagline: "Command line based tool for PE32/PE32+ file analysis."
-categories: ["forensic"]
+tagline: "Analyze PE files and extract strings from them."
+categories: ["pe-files"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/forensic.html"
-downloadUrl: "http://pev.sourceforge.net/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S pev` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "GNU General Public License (GPL) v2"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/examine+static+properties/pe+files"
+downloadUrl: "https://github.com/mentebinaria/readpe"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Command line based tool for PE32/PE32+ file analysis.
+Analyze PE files and extract strings from them.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

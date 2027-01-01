@@ -1,15 +1,15 @@
 ---
 name: "zulucrypt"
-tagline: "Front end to cryptsetup and tcplay and it allows easy management of encrypted block devices."
-categories: ["crypto"]
+tagline: "a cli and gui frontend to cryptsetup."
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/crypto.html"
-downloadUrl: "https://github.com/mhogomchungu/zuluCrypt"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S zulucrypt` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/zulucrypt"
+downloadUrl: "https://github.com/mhogomchungu/zuluCrypt/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S zulucrypt`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Front end to cryptsetup and tcplay and it allows easy management of encrypted block devices.
+a cli and gui frontend to cryptsetup.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

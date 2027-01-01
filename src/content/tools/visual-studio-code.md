@@ -4,11 +4,10 @@ tagline: "Powerful source code editor."
 categories: ["view-or-edit-files"]
 platforms: ["Linux"]
 license: "Custom license"
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://docs.remnux.org/discover-the-tools/view+or+edit+files"
-downloadUrl: "https://code.visualstudio.com/"
 commonlyOn: ["REMnux"]
-gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing linked above for details."
 ---
 
 Powerful source code editor.

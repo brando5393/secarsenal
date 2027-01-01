@@ -1,9 +1,9 @@
 ---
 name: "phishery"
 tagline: "Basic Auth Credential Harvester with Word Doc Template Injector"
-categories: ["uncategorized"]
+categories: ["initial-access"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/phishery/"
 downloadUrl: "https://github.com/ryhanson/phishery"
 repoUrl: "https://gitlab.com/kalilinux/packages/phishery"

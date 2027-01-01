@@ -1,15 +1,15 @@
 ---
 name: "shard"
-tagline: "A command line tool to detect shared passwords."
-categories: ["recon"]
+tagline: "A command line tool to detect shared passwords"
+categories: ["crackers"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/recon.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/shard"
 downloadUrl: "https://github.com/philwantsfish/shard"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S shard` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S shard`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A command line tool to detect shared passwords.
+A command line tool to detect shared passwords
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

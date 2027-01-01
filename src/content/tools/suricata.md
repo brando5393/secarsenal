@@ -1,15 +1,15 @@
 ---
-name: "suricata"
-tagline: "An Open Source Next Generation Intrusion Detection and Prevention Engine."
-categories: ["defensive"]
+name: "Suricata"
+tagline: "Suricata is a free and open source, mature, fast and robust network threat detection engine."
+categories: ["network-security-monitoring"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/defensive.html"
-downloadUrl: "https://suricata.io/download/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S suricata` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://docs.securityonion.net/en/2.4/suricata.html#suricata"
+downloadUrl: "https://suricata.io"
+commonlyOn: ["Security Onion"]
+gettingStarted: "Bundled with Security Onion. See Security Onion's official tool documentation and upstream website linked above for details."
 ---
 
-An Open Source Next Generation Intrusion Detection and Prevention Engine.
+Suricata is a free and open source, mature, fast and robust network threat detection engine. Suricata inspects the network traffic using a powerful and extensive rules and signature language, and has powerful Lua scripting support for detection of complex threats.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

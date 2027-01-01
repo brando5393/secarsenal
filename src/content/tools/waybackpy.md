@@ -1,9 +1,9 @@
 ---
 name: "waybackpy"
 tagline: "Access Wayback Machine’s API using Python"
-categories: ["uncategorized"]
+categories: ["web-scanning"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/waybackpy/"
 downloadUrl: "https://github.com/akamhy/waybackpy"
 repoUrl: "https://gitlab.com/kalilinux/packages/waybackpy"

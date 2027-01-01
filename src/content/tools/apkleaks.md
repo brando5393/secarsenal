@@ -1,15 +1,14 @@
 ---
-name: "apkleaks"
-tagline: "Scanning APK file for URIs, endpoints & secrets."
-categories: ["mobile"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/mobile.html"
-downloadUrl: "https://github.com/dwisiswant0/apkleaks"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S apkleaks` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+name: "APKLeaks"
+tagline: "Open-source tool that scans APK files for hardcoded secrets, API endpoints, and sensitive information."
+categories: ["mobile-osint"]
+platforms: ["Web"]
+lastVerified: 2027-01-01
+docsUrl: "https://github.com/dwisiswant0/apkleaks"
+commonlyOn: []
+gettingStarted: "Best for: API endpoint discovery, hardcoded credential detection, sensitive data extraction from APKs. See the official site linked above for details."
 ---
 
-Scanning APK file for URIs, endpoints & secrets.
+Open-source tool that scans APK files for hardcoded secrets, API endpoints, and sensitive information.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

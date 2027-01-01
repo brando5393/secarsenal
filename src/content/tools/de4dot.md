@@ -1,15 +1,16 @@
 ---
 name: "de4dot"
-tagline: ".NET deobfuscator and unpacker."
-categories: ["windows"]
+tagline: "Deobfuscate and unpack .NET programs."
+categories: ["net"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/windows.html"
-downloadUrl: "https://github.com/de4dot/de4dot"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S de4dot` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "GNU General Public License (GPL) v3.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/statically+analyze+code/.net"
+downloadUrl: "https://github.com/0xd4d/de4dot"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-.NET deobfuscator and unpacker.
+Deobfuscate and unpack .NET programs.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

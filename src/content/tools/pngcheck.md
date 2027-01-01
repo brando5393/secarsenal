@@ -1,15 +1,15 @@
 ---
 name: "pngcheck"
-tagline: "Verifies the integrity of PNG, JNG and MNG files by checking the CRCs and decompressing the image data."
+tagline: "Verifies the integrity of PNG, JNG and MNG files by checking the CRCs and decompressing the image data"
 categories: ["stego"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/stego.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/pngcheck"
 downloadUrl: "http://www.libpng.org/pub/png/apps/pngcheck.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S pngcheck` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S pngcheck`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Verifies the integrity of PNG, JNG and MNG files by checking the CRCs and decompressing the image data.
+Verifies the integrity of PNG, JNG and MNG files by checking the CRCs and decompressing the image data
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

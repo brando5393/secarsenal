@@ -1,15 +1,15 @@
 ---
 name: "yasat"
-tagline: "Yet Another Stupid Audit Tool."
-categories: ["scanner"]
+tagline: "A simple stupid audit tool"
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/scanner.html"
-downloadUrl: "https://yasat.sourceforge.net/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S yasat` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/yasat"
+downloadUrl: "http://yasat.sourceforge.net"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S yasat`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Yet Another Stupid Audit Tool.
+A simple stupid audit tool
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

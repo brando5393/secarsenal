@@ -1,15 +1,15 @@
 ---
 name: "firecat"
-tagline: "A penetration testing tool that allows you to punch reverse TCP tunnels out of a compromised network."
-categories: ["networking"]
+tagline: "Penetration testing tool that allows you to punch reverse TCP tunnels out of a compromised network"
+categories: ["tunnel"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/firecat"
 downloadUrl: "https://github.com/BishopFox/firecat"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S firecat` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S firecat`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A penetration testing tool that allows you to punch reverse TCP tunnels out of a compromised network.
+Penetration testing tool that allows you to punch reverse TCP tunnels out of a compromised network
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

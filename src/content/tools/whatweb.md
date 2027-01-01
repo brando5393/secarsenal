@@ -1,9 +1,9 @@
 ---
 name: "whatweb"
 tagline: "Next generation web scanner"
-categories: ["web-vulnerability-scanning"]
+categories: ["web-scanning"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/whatweb/"
 downloadUrl: "https://github.com/urbanadventurer/WhatWeb"
 repoUrl: "https://pkg.kali.org/pkg/whatweb"

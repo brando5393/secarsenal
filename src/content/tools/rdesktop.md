@@ -3,9 +3,9 @@ name: "rdesktop"
 tagline: "RDP client for Windows NT/2000 Terminal Server and Windows Servers"
 categories: ["lateral-movement"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/rdesktop/"
-downloadUrl: "https://www.rdesktop.org/"
+downloadUrl: "https://github.com/marcofortina/rdesktop"
 repoUrl: "https://salsa.debian.org/debian/rdesktop"
 commonlyOn: ["Kali Linux"]
 gettingStarted: "See the official Kali tool page and upstream homepage linked above for installation and usage details."

@@ -1,15 +1,15 @@
 ---
 name: "wuzz"
-tagline: "Interactive cli tool for HTTP inspection."
-categories: ["webapp"]
+tagline: "Interactive cli tool for HTTP inspection"
+categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/webapp.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/wuzz"
 downloadUrl: "https://github.com/asciimoo/wuzz"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S wuzz` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S wuzz`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Interactive cli tool for HTTP inspection.
+Interactive cli tool for HTTP inspection
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

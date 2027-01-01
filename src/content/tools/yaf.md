@@ -1,15 +1,15 @@
 ---
 name: "yaf"
-tagline: "Yet Another Flowmeter."
-categories: ["networking"]
+tagline: "Yet Another Flowmeter"
+categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
-downloadUrl: "https://tools.netsa.cert.org/yaf/download.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S yaf` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/yaf"
+downloadUrl: "http://tools.netsa.cert.org/yaf/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S yaf`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Yet Another Flowmeter.
+Yet Another Flowmeter
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,16 @@
 ---
 name: "tcpxtract"
-tagline: "A tool for extracting files from network traffic."
-categories: ["misc"]
+tagline: "Extract files from network traffic."
+categories: ["monitoring"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-downloadUrl: "http://tcpxtract.sourceforge.net"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S tcpxtract` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "GNU General Public License (GPL) v2"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/explore+network+interactions/monitoring"
+downloadUrl: "http://tcpxtract.sourceforge.net/"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A tool for extracting files from network traffic.
+Extract files from network traffic.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

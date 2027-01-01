@@ -1,13 +1,13 @@
 ---
 name: "passivedns"
 tagline: "A network sniffer that logs all DNS server replies for use in a passive DNS setup."
-categories: ["sniffer"]
+categories: ["sniffers"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/sniffer.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/passivedns"
 downloadUrl: "https://github.com/gamelinux/passivedns"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S passivedns` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S passivedns`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 A network sniffer that logs all DNS server replies for use in a passive DNS setup.

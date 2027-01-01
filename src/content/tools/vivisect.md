@@ -1,15 +1,16 @@
 ---
-name: "vivisect"
-tagline: "A Python based static analysis and reverse engineering framework."
-categories: ["debugger"]
+name: "Vivisect"
+tagline: "Statically examine and emulate binary files."
+categories: ["general"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/debugger.html"
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/statically+analyze+code/general"
 downloadUrl: "https://github.com/vivisect/vivisect"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S vivisect` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A Python based static analysis and reverse engineering framework.
+Statically examine and emulate binary files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

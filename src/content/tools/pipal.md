@@ -1,9 +1,9 @@
 ---
 name: "pipal"
 tagline: "Statistical analysis on password dumps"
-categories: ["reporting-tools"]
+categories: ["password-profiling-wordlists"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/pipal/"
 downloadUrl: "https://www.digininja.org/projects/pipal.php"
 repoUrl: "https://gitlab.com/kalilinux/packages/pipal"

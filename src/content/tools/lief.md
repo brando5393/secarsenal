@@ -1,15 +1,16 @@
 ---
-name: "lief"
-tagline: "Library to instrument executable formats."
-categories: ["disassembler"]
+name: "LIEF"
+tagline: "Parse and analyze PE, ELF, MachO, DEX, OAT, VDEX, ART, and DWARF executable formats."
+categories: ["general"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/disassembler.html"
-downloadUrl: "https://github.com/lief-project/lief"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S lief` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/examine+static+properties/general"
+downloadUrl: "https://lief.re"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Library to instrument executable formats.
+Parse and analyze PE, ELF, MachO, DEX, OAT, VDEX, ART, and DWARF executable formats.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

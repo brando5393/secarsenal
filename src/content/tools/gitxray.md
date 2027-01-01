@@ -1,9 +1,9 @@
 ---
 name: "gitxray"
 tagline: "Scan GitHub repositories and contributors to collect data"
-categories: ["unsecured-credentials"]
+categories: ["reconnaissance"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/gitxray/"
 downloadUrl: "https://kulkansecurity.github.io/gitxray/"
 repoUrl: "https://gitlab.com/kalilinux/packages/gitxray"

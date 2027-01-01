@@ -1,15 +1,15 @@
 ---
 name: "ikecrack"
-tagline: "An IKE/IPSec crack tool designed to perform Pre-Shared-Key analysis of RFC compliant aggressive mode authentication"
-categories: ["cracker"]
+tagline: "An IKE/IPSec crack tool designed to perform Pre-Shared-Key analyze of RFC compliant aggressive mode authentication"
+categories: ["crackers"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/cracker.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/ikecrack"
 downloadUrl: "http://sourceforge.net/projects/ikecrack/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S ikecrack` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S ikecrack`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-An IKE/IPSec crack tool designed to perform Pre-Shared-Key analysis of RFC compliant aggressive mode authentication
+An IKE/IPSec crack tool designed to perform Pre-Shared-Key analyze of RFC compliant aggressive mode authentication
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

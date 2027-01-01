@@ -1,15 +1,14 @@
 ---
-name: "zeek"
-tagline: "A powerful network analysis framework that is much different from the typical IDS you may know."
-categories: ["networking"]
+name: "Zeek"
+tagline: "Zeek"
+categories: ["network-security-monitoring"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
-downloadUrl: "https://github.com/zeek/zeek"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S zeek` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://docs.securityonion.net/en/2.4/zeek.html#zeek"
+commonlyOn: ["Security Onion"]
+gettingStarted: "Bundled with Security Onion. See Security Onion's official tool documentation linked above for details."
 ---
 
-A powerful network analysis framework that is much different from the typical IDS you may know.
+Zeek is bundled with Security Onion.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,15 @@
 ---
 name: "sessionlist"
-tagline: "Sniffer that intents to sniff HTTP packets and attempts to reconstruct interesting authentication data from websites tha"
+tagline: "Sniffer that intents to sniff HTTP packets and attempts to reconnaissancestruct interesting authentication data from websites that do not employ prope"
 categories: ["networking"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/sessionlist"
 downloadUrl: "http://www.0xrage.com/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S sessionlist` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S sessionlist`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Sniffer that intents to sniff HTTP packets and attempts to reconstruct interesting authentication data from websites that do not employ proper secure cookie auth.
+Sniffer that intents to sniff HTTP packets and attempts to reconnaissancestruct interesting authentication data from websites that do not employ proper secure cookie auth.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

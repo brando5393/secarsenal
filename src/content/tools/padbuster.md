@@ -1,9 +1,9 @@
 ---
 name: "padbuster"
 tagline: "Script for performing Padding Oracle attacks"
-categories: ["defense-evasion"]
+categories: ["initial-access"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/padbuster/"
 downloadUrl: "https://github.com/GDSSecurity/PadBuster"
 repoUrl: "https://gitlab.com/kalilinux/packages/padbuster"

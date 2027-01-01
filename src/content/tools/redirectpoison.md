@@ -3,11 +3,11 @@ name: "redirectpoison"
 tagline: "A tool to poison a targeted issuer of SIP INVITE requests with 301 (i.e. Moved Permanently) redirection responses."
 categories: ["voip"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/voip.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/redirectpoison"
 downloadUrl: "http://www.hackingexposedvoip.com/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S redirectpoison` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S redirectpoison`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 A tool to poison a targeted issuer of SIP INVITE requests with 301 (i.e. Moved Permanently) redirection responses.

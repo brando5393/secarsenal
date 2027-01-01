@@ -1,15 +1,14 @@
 ---
-name: "xray"
-tagline: "A tool for recon, mapping and OSINT gathering from public networks."
-categories: ["recon"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/recon.html"
-downloadUrl: "https://github.com/evilsocket/xray"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S xray` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+name: "XRay"
+tagline: "Go-based network reconnaissance tool that automates subdomain enumeration via DNS brute force, integrates Shodan for port discovery, and gathers…"
+categories: ["domain-name"]
+platforms: ["Web"]
+lastVerified: 2027-01-01
+docsUrl: "https://github.com/evilsocket/xray"
+commonlyOn: []
+gettingStarted: "Best for: Automated subdomain discovery with banner grabbing, open port enumeration, Shodan integration. See the official site linked above for details."
 ---
 
-A tool for recon, mapping and OSINT gathering from public networks.
+Go-based network reconnaissance tool that automates subdomain enumeration via DNS brute force, integrates Shodan for port discovery, and gathers banner information with web UI visualization.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

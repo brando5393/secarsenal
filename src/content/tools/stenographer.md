@@ -1,15 +1,14 @@
 ---
-name: "stenographer"
-tagline: "A packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets o"
-categories: ["sniffer"]
+name: "Stenographer"
+tagline: "Stenographer"
+categories: ["network-security-monitoring"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/sniffer.html"
-downloadUrl: "https://github.com/google/stenographer"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S stenographer` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://docs.securityonion.net/en/2.4/stenographer.html#stenographer"
+commonlyOn: ["Security Onion"]
+gettingStarted: "Bundled with Security Onion. See Security Onion's official tool documentation linked above for details."
 ---
 
-A packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets.
+Stenographer is bundled with Security Onion.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

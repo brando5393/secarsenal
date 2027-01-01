@@ -1,15 +1,15 @@
 ---
 name: "smtpscan"
-tagline: "An SMTP scanner"
-categories: ["fingerprint"]
+tagline: "A tool to guess which MTA is used by sending several special SMTP requests and by comparing error codes"
+categories: ["fingerprinting"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/fingerprint.html"
-downloadUrl: "http://packetstormsecurity.com/files/31102/smtpscan.5.tar.gz.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S smtpscan` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/smtpscan"
+downloadUrl: "http://packetstormsecurity.com/files/31102/smtpscan-$pkgver.tar.gz.html"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S smtpscan`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-An SMTP scanner
+A tool to guess which MTA is used by sending several special SMTP requests and by comparing error codes
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,16 @@
 ---
 name: "box-js"
-tagline: "A tool for studying JavaScript malware."
-categories: ["malware"]
+tagline: "Analyze suspicious JavaScript scripts."
+categories: ["scripts"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/malware.html"
+license: "MIT License"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts"
 downloadUrl: "https://github.com/CapacitorSet/box-js"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S box-js` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A tool for studying JavaScript malware.
+Analyze suspicious JavaScript scripts.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).
