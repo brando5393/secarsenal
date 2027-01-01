@@ -20,6 +20,10 @@ one line per month. See CONTRIBUTING.md.
   postcss-selector-parser, and vite. The domutils, css-what, and parse5
   advisories remain open because the patched versions are major upgrades
   of packages that cheerio and svgo pin to the current major.
+- The two high domutils advisories and the high parse5 advisory are
+  allowlisted in `scripts/audit-allowlist.json` until 2027-04-01, with
+  reasons: no cheerio release supports the fixed majors, and the worst
+  case is a stalled sync job. See SECURITY.md.
 
 ### Changed
 - Dependency bumps (Dependabot #63, #68, #69, #70): astro ^7.4.12,
