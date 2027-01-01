@@ -1,4 +1,4 @@
-# Workers equivalent of customHttp.yml (keep in sync). Deliberately no HSTS preload; see SECURITY.md.
+# Response headers for every static asset, applied by Cloudflare Workers. Deliberately no HSTS preload; see SECURITY.md.
 /*
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; base-uri 'self'; frame-ancestors 'none';
   X-Content-Type-Options: nosniff

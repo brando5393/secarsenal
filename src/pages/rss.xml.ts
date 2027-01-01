@@ -10,8 +10,9 @@ import { getCollection } from 'astro:content';
 // pubDate uses each entry's `lastVerified` field — this is a "last
 // reviewed/updated" feed, not a strict "date added" one, since the
 // content schema doesn't track a separate added-on date and deriving
-// one from git history would be fragile against a shallow clone in CI/
-// Amplify's build environment.
+// one from git history would be fragile against a shallow clone in CI
+// (the deploy workflow checks out with `fetch-depth: 0`, so full history is
+// present in production builds).
 export async function GET(context: APIContext) {
   const entries = await getCollection('os');
   const sorted = [...entries].sort((a, b) => b.data.lastVerified.valueOf() - a.data.lastVerified.valueOf());

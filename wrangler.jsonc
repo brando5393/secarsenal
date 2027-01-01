@@ -6,11 +6,18 @@
   "assets": {
     "directory": "./dist",
     // Serves the nearest 404.html with a real 404 status for unmatched
-    // paths. Replaces Amplify's console rule "/<*> -> /404.html (404)".
+    // paths. Matches the old Amplify rule "/<*> -> /404.html (404)".
     "not_found_handling": "404-page"
   },
-  // Stage 1 of the Amplify move: deploy to workers.dev only so the build can
-  // be checked before secarsenal.org is pointed here.
-  "workers_dev": true,
+  // Both hostnames are Workers custom domains. Cloudflare manages their DNS
+  // records and certificates (a custom domain creates the DNS record and
+  // issues the certificate), so neither is edited by hand. www serves the
+  // same site as the apex, as it did on Amplify.
+  "routes": [
+    { "pattern": "secarsenal.org", "custom_domain": true },
+    { "pattern": "www.secarsenal.org", "custom_domain": true }
+  ],
+  // Off so the site is served only from the custom domains.
+  "workers_dev": false,
   "preview_urls": false
 }

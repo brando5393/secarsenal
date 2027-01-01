@@ -10,12 +10,9 @@ plus the headers below.
 
 ## Required response headers
 
-Set at the hosting layer via `customHttp.yml` in the repo root — AWS
-Amplify Hosting reads this file automatically on every build and
-applies it to every response, no console configuration needed. This
-was a documented "once deployed" TODO here that had gone stale: the
-site went live on Amplify before this file was ever added, so every
-response was missing all of these until it was.
+Set in `public/_headers`, which Cloudflare Workers applies to every static
+asset response, including the 404 page. (They were set via
+`customHttp.yml` while the site was on Amplify.)
 
 | Header | Value |
 |---|---|
@@ -26,10 +23,6 @@ response was missing all of these until it was.
 | `Permissions-Policy` | `geolocation=(), microphone=(), camera=()` |
 | `Strict-Transport-Security` | `max-age=63072000; includeSubDomains` |
 
-`public/_headers` carries the same headers for the Cloudflare Workers
-deployment. Keep it in sync with `customHttp.yml` until Amplify is
-retired.
-
 No `preload` directive: submitting to browsers' HSTS preload list is
 effectively permanent (removal takes months even after reverting the
 header), so that stays a separate, later decision once the
@@ -38,9 +31,9 @@ The header as set is fully reversible — just change or remove it.
 
 A baseline CSP is also set via a `<meta http-equiv>` tag in
 `src/layouts/BaseLayout.astro`, for defense-in-depth and so it's also
-present under `astro dev`/`astro preview`, which don't read
-`customHttp.yml` (that's an Amplify-hosting-specific mechanism) — the
-header above is still the authoritative version once deployed.
+present under `astro dev`/`astro preview`, which don't apply
+`public/_headers`. The header above is the authoritative version once
+deployed.
 
 ## Client-side scripts and CSP
 

@@ -26,6 +26,6 @@
   "triggers": { "crons": ["0 * * * *"] },
   // Requires the zone (secarsenal.org) to already be on Cloudflare, which
   // it is -- attaching this manages its own proxied DNS record, no manual
-  // CNAME needed the way the Amplify domain setup required.
+  // DNS record needed.
   "routes": [{ "pattern": "mcp.secarsenal.org", "custom_domain": true }]
 }

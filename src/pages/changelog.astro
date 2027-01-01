@@ -8,10 +8,9 @@ import matter from 'gray-matter';
 // A monthly "what changed" digest, computed from real git history at
 // build time — not a hand-maintained log, and deliberately not a feed
 // entry per tool (the README already correctly rejects that: bulk-
-// synced monthly, thousands at a time, would be pure noise). Amplify
-// does a full (non-shallow) `git clone` on every build — confirmed by
-// reading an actual build log, not assumed — so this history is really
-// there in production, not just in a local dev checkout.
+// synced monthly, thousands at a time, would be pure noise). The deploy
+// workflow checks out with `fetch-depth: 0`, so the full history is
+// present in production builds, not just in a local dev checkout.
 //
 // Real finding from building this: every monthly tools sync re-stamps
 // `lastVerified` on every tool it touches, whether or not anything
