@@ -1,15 +1,15 @@
 ---
 name: "arpoison"
-tagline: "The UNIX arp cache update utility."
-categories: ["exploitation"]
+tagline: "The UNIX arp cache update utility"
+categories: ["exploit"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/exploitation.html"
-downloadUrl: "http://www.arpoison.net/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S arpoison` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/arpoison"
+downloadUrl: "http://www.arpoison.net"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S arpoison`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-The UNIX arp cache update utility.
+The UNIX arp cache update utility
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

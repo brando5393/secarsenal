@@ -1,15 +1,16 @@
 ---
 name: "pcode2code"
-tagline: "VBA p-code decompiler."
-categories: ["decompiler"]
+tagline: "Decompile VBA macro p-code from Microsoft Office documents."
+categories: ["microsoft-office"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/decompiler.html"
+license: "GNU General Public License (GPL) v3"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/analyze+documents/microsoft+office"
 downloadUrl: "https://github.com/Big5-sec/pcode2code"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S pcode2code` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-VBA p-code decompiler.
+Decompile VBA macro p-code from Microsoft Office documents.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,16 @@
 ---
 name: "capa"
-tagline: "The FLARE team's open-source tool to identify capabilities in executable files."
-categories: ["defensive"]
+tagline: "Detect suspicious capabilities in PE files."
+categories: ["pe-files"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/defensive.html"
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/statically+analyze+code/pe-files"
 downloadUrl: "https://github.com/mandiant/capa"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S capa` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-The FLARE team's open-source tool to identify capabilities in executable files.
+Detect suspicious capabilities in PE files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

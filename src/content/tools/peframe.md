@@ -1,15 +1,16 @@
 ---
-name: "peframe"
-tagline: "Tool to perform static analysis on (portable executable) malware."
-categories: ["malware"]
+name: "PEframe"
+tagline: "Statically analyze PE and Microsoft Office files."
+categories: ["pe-files"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/malware.html"
-downloadUrl: "https://github.com/guelfoweb/peframe"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S peframe` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "Free, unknown license"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/examine+static+properties/pe+files"
+downloadUrl: "https://github.com/digitalsleuth/peframe"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Tool to perform static analysis on (portable executable) malware.
+Statically analyze PE and Microsoft Office files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

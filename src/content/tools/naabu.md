@@ -1,9 +1,9 @@
 ---
 name: "naabu"
 tagline: "Fast port scanner with a focus on reliability and simplicity"
-categories: ["uncategorized"]
+categories: ["network-information","network-service-discovery"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/naabu/"
 downloadUrl: "https://github.com/projectdiscovery/naabu"
 repoUrl: "https://gitlab.com/kalilinux/packages/naabu"

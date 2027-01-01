@@ -1,14 +1,14 @@
 ---
 name: "snmpscan"
-tagline: "A free, multi-processes SNMP scanner."
-categories: ["scanner"]
+tagline: "A free, multi-processes SNMP scanner"
+categories: ["scanners"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/scanner.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S snmpscan` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/snmpscan"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S snmpscan`. See the official ArchStrike package listing linked above for details."
 ---
 
-A free, multi-processes SNMP scanner.
+A free, multi-processes SNMP scanner
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

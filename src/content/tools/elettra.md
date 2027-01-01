@@ -1,15 +1,15 @@
 ---
 name: "elettra"
-tagline: "A plausible deniable cryptography tool that supports a dynamic number of files and requires a password for each file."
+tagline: "Encryption utility by Julia Identity"
 categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-downloadUrl: "https://www.winstonsmith.info/julia/elettra/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S elettra` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/elettra"
+downloadUrl: "http://www.winstonsmith.info/julia/${pkgname}/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S elettra`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A plausible deniable cryptography tool that supports a dynamic number of files and requires a password for each file.
+Encryption utility by Julia Identity
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

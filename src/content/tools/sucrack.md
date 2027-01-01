@@ -1,9 +1,9 @@
 ---
 name: "sucrack"
 tagline: "Multithreaded su bruteforcer"
-categories: ["password-cracking"]
+categories: ["brute-force"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/sucrack/"
 downloadUrl: "https://labs.portcullis.co.uk/tools/sucrack/"
 repoUrl: "https://salsa.debian.org/pkg-security-team/sucrack"

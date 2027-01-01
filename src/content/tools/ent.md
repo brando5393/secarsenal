@@ -3,10 +3,11 @@ name: "ent"
 tagline: "Pseudorandom number sequence test."
 categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S ent` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/ent"
+downloadUrl: "http://www.fourmilab.ch/random"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S ent`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 Pseudorandom number sequence test.

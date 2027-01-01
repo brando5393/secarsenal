@@ -3,9 +3,9 @@ name: "dos2unix"
 tagline: "Convert text file line endings between CRLF and LF"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/dos2unix/"
-downloadUrl: "https://waterlan.home.xs4all.nl/dos2unix.html"
+downloadUrl: "https://dos2unix.sourceforge.io/"
 repoUrl: "https://salsa.debian.org/debian/dos2unix"
 commonlyOn: ["Kali Linux"]
 gettingStarted: "See the official Kali tool page and upstream homepage linked above for installation and usage details."

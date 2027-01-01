@@ -1,15 +1,15 @@
 ---
 name: "eindeutig"
-tagline: "Examine the contents of Outlook Express DBX email repository files."
-categories: ["forensic"]
+tagline: "Examine the contents of Outlook Express DBX email repository files (forensic purposes)"
+categories: ["forensics"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/forensic.html"
-downloadUrl: "https://www.jonesdykstra.com/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S eindeutig` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/eindeutig"
+downloadUrl: "http://www.jonesdykstra.com/"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S eindeutig`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Examine the contents of Outlook Express DBX email repository files.
+Examine the contents of Outlook Express DBX email repository files (forensic purposes)
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

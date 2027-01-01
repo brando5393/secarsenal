@@ -8,5 +8,8 @@
   "logstash",
   "redis",
   "salt",
-  "strelka"
+  "stenographer",
+  "strelka",
+  "suricata",
+  "zeek"
 ]

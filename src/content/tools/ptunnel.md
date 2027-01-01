@@ -3,10 +3,10 @@ name: "ptunnel"
 tagline: "Tunnel TCP connections over ICMP packets"
 categories: ["protocol-tunneling"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/ptunnel/"
 downloadUrl: "http://www.mit.edu/afs.new/sipb/user/golem/tmp/ptunnel-0.61.orig/web/"
-repoUrl: "https://salsa.debian.org/alteholz/ptunnel"
+repoUrl: "https://salsa.debian.org/debian/ptunnel"
 commonlyOn: ["Kali Linux"]
 gettingStarted: "See the official Kali tool page and upstream homepage linked above for installation and usage details."
 ---

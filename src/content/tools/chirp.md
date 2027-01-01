@@ -1,9 +1,9 @@
 ---
 name: "chirp"
 tagline: "Configuration tool for amateur radios"
-categories: ["uncategorized"]
+categories: ["radio-frequency"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/chirp/"
 downloadUrl: "https://chirpmyradio.com/"
 repoUrl: "https://salsa.debian.org/debian-hamradio-team/chirp"

@@ -1,15 +1,14 @@
 ---
 name: "empire"
-tagline: "A PowerShell and Python post-exploitation agent."
-categories: ["automation"]
+tagline: "A pure PowerShell post-exploitation agent."
+categories: ["exploit"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/automation.html"
-downloadUrl: "https://github.com/BC-SECURITY/Empire"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S empire` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/empire"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S empire`. See the official ArchStrike package listing linked above for details."
 ---
 
-A PowerShell and Python post-exploitation agent.
+A pure PowerShell post-exploitation agent.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

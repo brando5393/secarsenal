@@ -3,7 +3,7 @@ name: "perl-net-write"
 tagline: "Net::Write - a portable interface to open and send raw data to network"
 categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://archstrike.org/packages/perl-net-write"
 commonlyOn: ["ArchStrike"]
 gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S perl-net-write`. See the official ArchStrike package listing linked above for details."

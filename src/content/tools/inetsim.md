@@ -1,16 +1,16 @@
 ---
-name: "inetsim"
-tagline: "Software suite for simulating common internet services"
-categories: ["uncategorized"]
+name: "INetSim"
+tagline: "Emulate common network services and interact with malware."
+categories: ["services"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://www.kali.org/tools/inetsim/"
-downloadUrl: "https://www.inetsim.org/index.html"
-repoUrl: "https://salsa.debian.org/pkg-security-team/inetsim"
-commonlyOn: ["Kali Linux"]
-gettingStarted: "See the official Kali tool page and upstream homepage linked above for installation and usage details."
+license: "GNU General Public License (GPL) v3"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/explore+network+interactions/services"
+downloadUrl: "https://www.inetsim.org/"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-INetSim is a software suite for simulating common internet services in a lab environment, e.g. for analyzing the network behaviour of unknown malware samples.
+Emulate common network services and interact with malware.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

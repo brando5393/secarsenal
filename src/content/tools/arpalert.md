@@ -1,13 +1,13 @@
 ---
 name: "arpalert"
 tagline: "Monitor ARP changes in ethernet networks."
-categories: ["networking"]
+categories: ["defense"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/arpalert"
 downloadUrl: "http://www.arpalert.org/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S arpalert` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S arpalert`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 Monitor ARP changes in ethernet networks.

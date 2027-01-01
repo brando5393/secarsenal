@@ -1,9 +1,9 @@
 ---
 name: "syft"
 tagline: "CLI tool for generating a SBOM from container images and filesystems"
-categories: ["uncategorized"]
+categories: ["vulnerability-scanning"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/syft/"
 downloadUrl: "https://github.com/anchore/syft"
 repoUrl: "https://gitlab.com/kalilinux/packages/syft"

@@ -1,15 +1,16 @@
 ---
-name: "evilclippy"
-tagline: "A cross-platform assistant for creating malicious MS Office documents."
-categories: ["exploitation"]
+name: "EvilClippy"
+tagline: "Modify aspects of Microsoft Office documents."
+categories: ["microsoft-office"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/exploitation.html"
+license: "GNU General Public License (GPL) v3.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/analyze+documents/microsoft+office"
 downloadUrl: "https://github.com/outflanknl/EvilClippy"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S evilclippy` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A cross-platform assistant for creating malicious MS Office documents.
+Modify aspects of Microsoft Office documents.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

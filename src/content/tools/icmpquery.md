@@ -1,13 +1,13 @@
 ---
 name: "icmpquery"
 tagline: "Send and receive ICMP queries for address mask and current time."
-categories: ["scanner"]
+categories: ["scanners"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/scanner.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/icmpquery"
 downloadUrl: "http://www.angio.net/security/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S icmpquery` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S icmpquery`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 Send and receive ICMP queries for address mask and current time.

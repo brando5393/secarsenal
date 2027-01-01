@@ -1,15 +1,16 @@
 ---
-name: "jstillery"
-tagline: "Advanced JavaScript Deobfuscation via Partial Evaluation."
-categories: ["webapp"]
+name: "JStillery"
+tagline: "Deobfuscate JavaScript scripts using AST and Partial Evaluation techniques."
+categories: ["scripts"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/webapp.html"
-downloadUrl: "https://github.com/mindedsecurity/JStillery"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S jstillery` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "GNU General Public License (GPL) v3"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/dynamically+reverse-engineer+code/scripts"
+downloadUrl: "https://github.com/mindedsecurity/jstillery"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Advanced JavaScript Deobfuscation via Partial Evaluation.
+Deobfuscate JavaScript scripts using AST and Partial Evaluation techniques.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

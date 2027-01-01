@@ -1,9 +1,9 @@
 ---
 name: "phpggc"
 tagline: "Generate payloads that exploit unsafe object deserialization"
-categories: ["persistence"]
+categories: ["resource-development"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/phpggc/"
 downloadUrl: "https://github.com/ambionics/phpggc"
 repoUrl: "https://gitlab.com/kalilinux/packages/phpggc"

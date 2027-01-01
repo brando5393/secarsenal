@@ -1,15 +1,16 @@
 ---
 name: "pdfresurrect"
-tagline: "A tool aimed at analyzing PDF documents."
-categories: ["forensic"]
+tagline: "Extract previous versions of content from PDF files."
+categories: ["pdf"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/forensic.html"
-downloadUrl: "http://packetstormsecurity.com/files/118459/PDFResurrect-PDF-Analyzer.12.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S pdfresurrect` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "GNU General Public License (GPL) v3"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/analyze+documents/pdf"
+downloadUrl: "https://github.com/enferex/pdfresurrect"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A tool aimed at analyzing PDF documents.
+Extract previous versions of content from PDF files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

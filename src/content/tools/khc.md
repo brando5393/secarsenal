@@ -1,15 +1,15 @@
 ---
 name: "khc"
-tagline: "A small tool designed to recover hashed known_hosts fiels back to their plain-text equivalents."
-categories: ["cracker"]
+tagline: "Known Host Cracker (khc) is a small tool designed to recover hashed known_host files back to their plain-text equivalents"
+categories: ["crackers"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/cracker.html"
-downloadUrl: "http://packetstormsecurity.com/files/87003/Known-Host-Cracker.2.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S khc` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/khc"
+downloadUrl: "http://packetstormsecurity.com/files/87003"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S khc`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A small tool designed to recover hashed known_hosts fiels back to their plain-text equivalents.
+Known Host Cracker (khc) is a small tool designed to recover hashed known_host files back to their plain-text equivalents
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

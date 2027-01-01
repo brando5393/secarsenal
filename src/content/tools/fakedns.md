@@ -1,15 +1,16 @@
 ---
 name: "fakedns"
-tagline: "A regular-expression based python MITM DNS server with correct DNS request passthrough and \"Not Found\" responses."
-categories: ["proxy"]
+tagline: "Respond to DNS queries with the specified IP address."
+categories: ["services"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/proxy.html"
-downloadUrl: "https://github.com/Crypt0s/FakeDns"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S fakedns` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/explore+network+interactions/services"
+downloadUrl: "https://github.com/SocialExploits/fakedns/blob/main/fakedns.py"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-A regular-expression based python MITM DNS server with correct DNS request passthrough and "Not Found" responses.
+Respond to DNS queries with the specified IP address.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

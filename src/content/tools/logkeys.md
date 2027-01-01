@@ -1,15 +1,15 @@
 ---
 name: "logkeys"
-tagline: "A GNU/Linux keylogger that worked."
-categories: ["keylogger"]
+tagline: "Simple keylogger supporting also USB keyboards."
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/keylogger.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/logkeys"
 downloadUrl: "https://github.com/kernc/logkeys"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S logkeys` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S logkeys`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-A GNU/Linux keylogger that worked.
+Simple keylogger supporting also USB keyboards.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

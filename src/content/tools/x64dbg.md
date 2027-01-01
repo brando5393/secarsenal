@@ -1,15 +1,15 @@
 ---
 name: "x64dbg"
-tagline: "An open-source x64/x32 debugger for windows."
-categories: ["windows"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/windows.html"
-downloadUrl: "https://github.com/x64dbg/x64dbg/releases"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S x64dbg` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+tagline: "x64dbg is a user mode debugger optimized for reverse engineering and malware analysis."
+categories: ["debuggers"]
+platforms: ["Windows"]
+lastVerified: 2027-01-01
+docsUrl: "https://github.com/mandiant/VM-Packages/tree/main/packages/x64dbg.vm"
+downloadUrl: "https://github.com/x64dbg/x64dbg"
+commonlyOn: ["FLARE VM"]
+gettingStarted: "Included by default in a FLARE VM install (`x64dbg` package). See the official VM-Packages listing and upstream homepage linked above for details."
 ---
 
-An open-source x64/x32 debugger for windows.
+x64dbg is a user mode debugger optimized for reverse engineering and malware analysis.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,15 @@
 ---
-name: "tor-browser"
-tagline: "Tor Browser Bundle: anonymous browsing using Firefox and Tor."
-categories: ["defensive"]
+name: "Tor Browser"
+tagline: "a web browser based on Mozilla Firefox and modified to protect your anonymity with:"
+categories: ["networking"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/defensive.html"
-downloadUrl: "https://download.torproject.org/tor-browser-for-desktop/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S tor-browser` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://tails.net/doc/about/features/index.en.html"
+downloadUrl: "https://www.torproject.org"
+commonlyOn: ["Tails"]
+gettingStarted: "Preinstalled on Tails. See Tails' official included-software page and upstream website linked above for details."
 ---
 
-Tor Browser Bundle: anonymous browsing using Firefox and Tor.
+a web browser based on Mozilla Firefox and modified to protect your anonymity with:
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

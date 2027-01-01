@@ -1,15 +1,15 @@
 ---
 name: "angr"
-tagline: "The next-generation binary analysis platform from UC Santa Barbaras Seclab."
-categories: ["binary"]
+tagline: "The next-generation binary analysis platform from UC Santa Barbara's Seclab!"
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/binary.html"
-downloadUrl: "https://pypi.org/project/angr/#files"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S angr` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/angr"
+downloadUrl: "https://github.com/angr/angr"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S angr`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-The next-generation binary analysis platform from UC Santa Barbaras Seclab.
+The next-generation binary analysis platform from UC Santa Barbara's Seclab!
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

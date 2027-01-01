@@ -1,13 +1,13 @@
 ---
 name: "hex2bin"
 tagline: "Converts Motorola and Intel hex files to binary."
-categories: ["binary"]
+categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/binary.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/hex2bin"
 downloadUrl: "http://hex2bin.sourceforge.net/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S hex2bin` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S hex2bin`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 Converts Motorola and Intel hex files to binary.

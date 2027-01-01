@@ -1,14 +1,15 @@
 ---
 name: "ipdecap"
-tagline: "Can decapsulate traffic encapsulated within GRE, IPIP, 6in4, ESP (ipsec) protocols, and can also remove IEEE 802.1Q (vir"
+tagline: "Decapsulate traffic encapsulated within GRE, IPIP, 6in4, ESP (ipsec) protocols, can also remove IEEE 802.1Q (virtual lan) header"
 categories: ["networking"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/networking.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S ipdecap` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/ipdecap"
+downloadUrl: "https://github.com/lpefferkorn/ipdecap"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S ipdecap`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Can decapsulate traffic encapsulated within GRE, IPIP, 6in4, ESP (ipsec) protocols, and can also remove IEEE 802.1Q (virtual lan) header.
+Decapsulate traffic encapsulated within GRE, IPIP, 6in4, ESP (ipsec) protocols, can also remove IEEE 802.1Q (virtual lan) header
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,14 @@
 ---
-name: "virustotal"
-tagline: "Command-line utility to automatically lookup on VirusTotal all files recursively contained in a directory."
-categories: ["malware"]
-platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/malware.html"
-downloadUrl: "https://github.com/botherder/virustotal"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S virustotal` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+name: "VirusTotal"
+tagline: "Multi-engine file and URL scanner that aggregates results from 70+ antivirus engines and threat feeds."
+categories: ["malicious-file-analysis"]
+platforms: ["Web"]
+lastVerified: 2027-01-01
+docsUrl: "https://www.virustotal.com/gui/"
+commonlyOn: []
+gettingStarted: "Best for: Malware analysis, URL reputation, file hash lookups. See the official site linked above for details."
 ---
 
-Command-line utility to automatically lookup on VirusTotal all files recursively contained in a directory.
+Multi-engine file and URL scanner that aggregates results from 70+ antivirus engines and threat feeds.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

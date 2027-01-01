@@ -1,13 +1,13 @@
 ---
 name: "pwdump"
 tagline: "Extracts the binary SAM and SYSTEM file from the filesystem and then the hashes."
-categories: ["windows"]
+categories: ["uncategorized"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/windows.html"
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/pwdump"
 downloadUrl: "http://www.tarasco.org/security/pwdump_7/index.html"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S pwdump` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S pwdump`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
 Extracts the binary SAM and SYSTEM file from the filesystem and then the hashes.

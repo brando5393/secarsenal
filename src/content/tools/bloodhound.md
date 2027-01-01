@@ -1,9 +1,9 @@
 ---
 name: "bloodhound"
 tagline: "Six Degrees of Domain Admin, BloodHound CE"
-categories: ["active-directory","discovery"]
+categories: ["active-directory","discovery","system-services"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/bloodhound/"
 downloadUrl: "https://github.com/SpecterOps/BloodHound"
 repoUrl: "https://gitlab.com/kalilinux/packages/bloodhound"

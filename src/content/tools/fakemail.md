@@ -1,15 +1,16 @@
 ---
 name: "fakemail"
-tagline: "Fake mail server that captures e-mails as files for acceptance testing."
-categories: ["misc"]
+tagline: "Intercept and examine SMTP email activity with this fake SMTP server."
+categories: ["services"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-downloadUrl: "http://sourceforge.net/projects/fakemail/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S fakemail` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/explore+network+interactions/services"
+downloadUrl: "https://hg.sr.ht/~olly/fakemail"
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Fake mail server that captures e-mails as files for acceptance testing.
+Intercept and examine SMTP email activity with this fake SMTP server.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

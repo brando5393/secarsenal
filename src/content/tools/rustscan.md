@@ -1,9 +1,9 @@
 ---
 name: "rustscan"
 tagline: "Modern Port Scanner"
-categories: ["uncategorized"]
+categories: ["network-information","network-service-discovery"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
+lastVerified: 2027-01-01
 docsUrl: "https://www.kali.org/tools/rustscan/"
 downloadUrl: "https://github.com/bee-san/RustScan"
 repoUrl: "https://gitlab.com/kalilinux/packages/rustscan"

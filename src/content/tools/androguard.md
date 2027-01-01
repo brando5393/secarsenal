@@ -1,15 +1,16 @@
 ---
 name: "androguard"
-tagline: "Reverse engineering, Malware and goodware analysis of Android applications and more."
-categories: ["binary"]
+tagline: "Examine Android files."
+categories: ["android"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/binary.html"
+license: "Apache License 2.0"
+lastVerified: 2027-01-01
+docsUrl: "https://docs.remnux.org/discover-the-tools/statically+analyze+code/android"
 downloadUrl: "https://github.com/androguard/androguard"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S androguard` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+commonlyOn: ["REMnux"]
+gettingStarted: "Preinstalled on REMnux. See the official REMnux tool listing and upstream website linked above for details."
 ---
 
-Reverse engineering, Malware and goodware analysis of Android applications and more.
+Examine Android files.
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).

@@ -1,15 +1,15 @@
 ---
 name: "leo"
-tagline: "Literate programmer's editor, outliner, and project manager."
+tagline: "Literate programmer's editor, outliner, and project manager"
 categories: ["misc"]
 platforms: ["Linux"]
-lastVerified: 2026-10-31
-docsUrl: "https://blackarch.org/misc.html"
-downloadUrl: "https://github.com/leo-editor/leo-editor/"
-commonlyOn: ["BlackArch"]
-gettingStarted: "Install on BlackArch with `pacman -S leo` (or add the BlackArch repository to an existing Arch Linux install). See the official BlackArch tool listing and upstream homepage linked above for details."
+lastVerified: 2027-01-01
+docsUrl: "https://archstrike.org/packages/leo"
+downloadUrl: "http://leoeditor.com"
+commonlyOn: ["ArchStrike"]
+gettingStarted: "Install by adding the ArchStrike repository to an existing Arch Linux install, then `pacman -S leo`. See the official ArchStrike package listing and upstream homepage linked above for details."
 ---
 
-Literate programmer's editor, outliner, and project manager.
+Literate programmer's editor, outliner, and project manager
 
 Only use this tool against systems you own or are explicitly authorized to test — see the [disclaimer](/disclaimer).
