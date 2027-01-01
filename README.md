@@ -30,7 +30,7 @@ npm run check-links   # verify every content entry's URLs are reachable
                        # and flag entries not verified in 180+ days
 ```
 
-Requires Node >= 22.12 (see `engines` in `package.json`). Astro 7.4+ needs >= 22.23.4, so `amplify.yml` pins the hosted build to Node 22.23.4; use the same locally if the build complains.
+Requires Node >= 22.12 (see `engines` in `package.json`). Astro 7.4+ needs >= 22.23.4, so the deploy workflow (`.github/workflows/deploy-site.yml`) pins it; use the same locally if the build complains.
 
 ## Stack
 
@@ -227,32 +227,24 @@ Code is licensed under [MIT](./LICENSE). Content under `src/content/`
 
 ## Deployment
 
-Live on **AWS Amplify Hosting**, connected to this repo's `master`
-branch: every push builds and deploys automatically, no manual step.
-Also reachable at Amplify's default domain,
-`https://master.d68esdk03yoqv.amplifyapp.com`.
+The site is served by **Cloudflare Workers static assets**, configured by
+the root `wrangler.jsonc` (no Worker script). It was on AWS Amplify
+Hosting until 2027-01-01.
 
-`secarsenal.org` is registered through **Cloudflare Registrar** and
-pointed at this Amplify app via CNAME, keeping hosting on AWS as-is.
-DNS lives on Cloudflare, not Route 53: three DNS-only CNAME records
-for the apex, `www`, and Amplify's ACM validation record. Cloudflare
-can't literally serve a CNAME at the zone apex per spec, so it
-flattens that record to CloudFront's real addresses at resolve time;
-Amplify's domain-status check accepts this, even though the
-per-subdomain detail for the apex can show `verified: false`
-(cosmetic, not a sign anything's broken). The site is
-being moved to Cloudflare Workers (static assets, configured by
-`wrangler.jsonc` in the repo root). `.github/workflows/deploy-site.yml`
-already deploys every master push to the Worker's workers.dev URL for
-checking, and `secarsenal.org` will switch over in a follow-up change.
+`.github/workflows/deploy-site.yml` builds on every push to `master`
+(with full git history, because `/changelog` and the RSS feed read it)
+and runs `wrangler deploy` with the repo secret `CLOUDFLARE_API_TOKEN`.
 
-Response headers (`SECURITY.md`) are set via `customHttp.yml`, which
-Amplify reads automatically on every build. The Worker takes the same
-headers from `public/_headers`. Redirects (the
-`/<*> â†’ /404.html` fallback) aren't git-managed. Amplify has no
-repo-file equivalent, so that rule lives only in the console (Hosting
-â†’ Rewrites and redirects) and would need re-adding if the app were
-ever recreated.
+`secarsenal.org` and `www.secarsenal.org` are Workers custom domains. The
+zone's DNS is on Cloudflare (the registrar is Cloudflare Registrar), and
+Cloudflare manages the DNS records and certificates for those two
+hostnames.
+
+Response headers (`SECURITY.md`) come from `public/_headers`. Unmatched
+paths get `dist/404.html` with a real 404 status via
+`not_found_handling: "404-page"`.
+
+The MCP server is a separate Worker, deployed by its own workflow.
 
 ## Public MCP server
 

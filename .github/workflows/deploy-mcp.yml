@@ -1,7 +1,7 @@
 name: Deploy MCP server
 
 # Deploys mcp-server/ (a separate Cloudflare Worker, unrelated to the main
-# Amplify-hosted site) whenever that directory changes on master. This is
+# site, which deploy-site.yml deploys separately) whenever that directory changes on master. This is
 # the repo's first workflow that deploys to a third party rather than just
 # reading/building/opening a PR, so — like sync-tools.yml, the repo's other
 # workflow that reaches outside GitHub — actions are pinned to a commit SHA

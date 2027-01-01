@@ -42,6 +42,12 @@ one line per month. See CONTRIBUTING.md.
   actions/setup-node 7.2.0 and peter-evans/create-pull-request 8.1.5.
 - tailwindcss 4 (Dependabot #65) is deliberately held back. It is a major
   upgrade that breaks the Tailwind 3 and @material-tailwind/html setup.
+- secarsenal.org and www.secarsenal.org now serve from Cloudflare Workers
+  (custom domains attached by `wrangler deploy`). The workers.dev URL is
+  turned off, and the site no longer deploys to AWS Amplify Hosting.
+
+### Removed
+- `amplify.yml` and `customHttp.yml`.
 
 ## 2026-10-31
 
