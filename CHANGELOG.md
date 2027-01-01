@@ -14,6 +14,13 @@ one line per month. See CONTRIBUTING.md.
 
 ## 2027-01-01
 
+### Added
+- Cloudflare Workers static-assets config (`wrangler.jsonc`,
+  `public/_headers`) and a `deploy-site.yml` workflow that builds with full
+  git history and deploys to the Worker's workers.dev URL on every push to
+  master. `secarsenal.org` still serves from Amplify until the DNS cutover,
+  which is a separate change.
+
 ### Fixed
 - Dependency advisories in the root lockfile, cleared with `npm audit fix`
   (no `--force`): cross-spawn, fast-xml-parser, js-yaml, semver,

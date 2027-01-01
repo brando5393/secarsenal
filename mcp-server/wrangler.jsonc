@@ -1,9 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   // Separate deployment from the main site's own root wrangler.jsonc
-  // (which is an unrelated, unused assets-only fallback config for a
-  // possible future Amplify -> Workers migration of secarsenal.org
-  // itself). This one is a real, active Worker.
+  // (the site's own static-assets Worker, deployed separately by
+  // deploy-site.yml). This one is the MCP server Worker.
   "name": "secarsenal-mcp",
   "main": "src/index.ts",
   "compatibility_date": "2026-09-08",

@@ -1,0 +1,16 @@
+{
+  // Static Astro build served as Workers static assets. No Worker script:
+  // every request is answered from dist/ by the assets layer.
+  "name": "secarsenal",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./dist",
+    // Serves the nearest 404.html with a real 404 status for unmatched
+    // paths. Replaces Amplify's console rule "/<*> -> /404.html (404)".
+    "not_found_handling": "404-page"
+  },
+  // Stage 1 of the Amplify move: deploy to workers.dev only so the build can
+  // be checked before secarsenal.org is pointed here.
+  "workers_dev": true,
+  "preview_urls": false
+}
