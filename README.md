@@ -240,12 +240,15 @@ can't literally serve a CNAME at the zone apex per spec, so it
 flattens that record to CloudFront's real addresses at resolve time;
 Amplify's domain-status check accepts this, even though the
 per-subdomain detail for the apex can show `verified: false`
-(cosmetic, not a sign anything's broken). A Cloudflare Workers
-migration was scoped as a fallback (`wrangler.jsonc` in the repo root)
-but isn't the active plan.
+(cosmetic, not a sign anything's broken). The site is
+being moved to Cloudflare Workers (static assets, configured by
+`wrangler.jsonc` in the repo root). `.github/workflows/deploy-site.yml`
+already deploys every master push to the Worker's workers.dev URL for
+checking, and `secarsenal.org` will switch over in a follow-up change.
 
 Response headers (`SECURITY.md`) are set via `customHttp.yml`, which
-Amplify reads automatically on every build. Redirects (the
+Amplify reads automatically on every build. The Worker takes the same
+headers from `public/_headers`. Redirects (the
 `/<*> â†’ /404.html` fallback) aren't git-managed. Amplify has no
 repo-file equivalent, so that rule lives only in the console (Hosting
 â†’ Rewrites and redirects) and would need re-adding if the app were
