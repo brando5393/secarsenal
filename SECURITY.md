@@ -101,8 +101,14 @@ blocking the page. Clearing browser data for the site resets both.
   no available fix can be accepted only via an entry in
   `scripts/audit-allowlist.json`, which requires a written reason and an
   expiry date; the gate fails on an expired entry and flags a stale one
-  (advisory gone) for deletion. The main site's allowlist is currently
-  empty. Its one past entry, `braces` (GHSA-vfj7-8cjw-p6xm), was removed
+  (advisory gone) for deletion. The main site's allowlist holds three
+  entries, reviewed 2027-01-01 and expiring 2027-04-01: two `domutils`
+  advisories (GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr) and one `parse5`
+  advisory (GHSA-wp8c-jm64-5g84). All three arrive only through
+  `cheerio`, whose latest release (1.2.0) still requires the unpatched
+  majors. They are CPU-exhaustion issues reachable from the sync scripts'
+  parsing of upstream pages, so the worst case is a stalled CI job. An
+  earlier entry, `braces` (GHSA-vfj7-8cjw-p6xm), was removed
   2026-10-31 because GitHub **withdrew the advisory** on 2026-10-23, not
   because anything was fixed: no patched `braces` was ever released and
   3.0.3 is still what's installed. (Until then it was accepted as

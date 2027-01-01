@@ -12,6 +12,30 @@ user-visible effect, or docs policy adds an entry here in the same PR.**
 Routine Dependabot bumps and scheduled content syncs can be folded into
 one line per month. See CONTRIBUTING.md.
 
+## 2027-01-01
+
+### Fixed
+- Dependency advisories in the root lockfile, cleared with `npm audit fix`
+  (no `--force`): cross-spawn, fast-xml-parser, js-yaml, semver,
+  postcss-selector-parser, and vite. The domutils, css-what, and parse5
+  advisories remain open because the patched versions are major upgrades
+  of packages that cheerio and svgo pin to the current major.
+- The two high domutils advisories and the high parse5 advisory are
+  allowlisted in `scripts/audit-allowlist.json` until 2027-04-01, with
+  reasons: no cheerio release supports the fixed majors, and the worst
+  case is a stalled sync job. See SECURITY.md.
+
+### Changed
+- Dependency bumps (Dependabot #63, #68, #69, #70): astro ^7.4.12,
+  @astrojs/sitemap ^3.7.5, lucide-static ^1.74.0 and pagefind ^1.6.0.
+  The lockfile resolves astro 7.5.8, @astrojs/sitemap 3.7.8 and
+  lucide-static 1.98.0. astro 7.5 needs Node >= 22.23.4, the version
+  amplify.yml already pins.
+- GitHub Actions bumps (Dependabot #71, #73), keeping the existing pins:
+  actions/setup-node 7.2.0 and peter-evans/create-pull-request 8.1.5.
+- tailwindcss 4 (Dependabot #65) is deliberately held back. It is a major
+  upgrade that breaks the Tailwind 3 and @material-tailwind/html setup.
+
 ## 2026-10-31
 
 ### Added

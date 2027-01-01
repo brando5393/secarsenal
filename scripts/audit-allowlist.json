@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "GHSA-42h4-gpjh-8xhf",
+    "package": "domutils",
+    "severity": "high",
+    "reviewed": "2027-01-01",
+    "expires": "2027-04-01",
+    "reason": "CPU exhaustion in removeSubsets() on deeply nested or very wide documents. Fixed only in domutils 4.1.0, part of a new major line (domhandler 6, htmlparser2 12, css-select 7) that no cheerio release supports: cheerio 1.2.0, the latest as of 2027-01-01, requires domutils ^3.2.2, and astro's svgo -> css-select@6 also resolves 3.2.2. Forcing 4.x with overrides would run cheerio on a dependency set it was never built against. Reachable through cheerio.load() in scripts/sync-*.mjs, which parse pages from the upstream tool sites in the scheduled sync workflow (60-minute job timeout), and through svgo on committed SVGs at build time. Worst case is a stalled or timed-out CI job: a denial of service, not code execution, so the job's write-scoped token is not exposed, and nothing reaches the static site or the MCP Worker. Remove when cheerio moves to domutils 4; expires so it gets re-reviewed."
+  },
+  {
+    "id": "GHSA-67qx-9g9r-35qr",
+    "package": "domutils",
+    "severity": "high",
+    "reviewed": "2027-01-01",
+    "expires": "2027-04-01",
+    "reason": "Nested feed items multiply media objects in getFeed(). Same dependency chain and same lack of a fix as GHSA-42h4-gpjh-8xhf: patched only in domutils 4.1.0, which cheerio 1.2.0 (latest as of 2027-01-01) does not support. getFeed() is a feed-parsing helper that neither cheerio nor any script here calls (no getFeed or parseFeed anywhere in scripts/ or src/), so the vulnerable path is not reached. Remove when cheerio moves to domutils 4; expires so it gets re-reviewed."
+  },
+  {
+    "id": "GHSA-wp8c-jm64-5g84",
+    "package": "parse5",
+    "severity": "high",
+    "reviewed": "2027-01-01",
+    "expires": "2027-04-01",
+    "reason": "Denial of service through incorrect low-surrogate pairing. Fixed only in parse5 8.1.1; cheerio 1.2.0 (latest as of 2027-01-01) requires parse5 ^7.3.0 and the ^7 tree adapter and parser stream, so there is no compatible fixed version. Reachable through cheerio.load() in scripts/sync-*.mjs on pages fetched from the upstream tool sites during the scheduled sync workflow (60-minute job timeout). Worst case is a stalled or timed-out CI job: not code execution, so the job's write-scoped token is not exposed, and nothing reaches the static site or the MCP Worker. Remove when cheerio moves to parse5 8; expires so it gets re-reviewed."
+  }
+]
